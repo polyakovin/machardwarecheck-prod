@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="app-base" content="/">
+  <meta name="app-origin" content="https://machardwarecheck.com">
+  <meta name="theme-color" content="#f6f7f8">
+  <meta name="description" content="Run a MacBook keyboard test to see which physical keys reach your browser. Check missed presses, compare left and right modifiers, and clear the key map.">
+  <title>MacBook Keyboard Test for Missed and Sticking Keys</title>
+  <link rel="canonical" href="https://machardwarecheck.com/macbook-keyboard-test/">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="app"><div class="workspace"><main id="main"><article class="check-guide" aria-labelledby="guide-title">
+    <header class="guide-header">
+      <h1 id="guide-title">MacBook Keyboard Test</h1>
+      <p class="guide-answer">Run the <strong>MacBook keyboard test</strong> to see which physical keys the browser receives and which positions stay marked after each press.</p>
+    </header>
+    <section class="guide-section">
+      <h2>Work through the key rows</h2>
+      <ol class="guide-how-to"><li>Click the area labeled “Click here and press each key once.” Start with the number row, then work left to right through the letters.</li><li>Watch the key light up, release it, and look for a lasting mark. Keys tested counts distinct key codes, so pressing the same key again leaves the total unchanged.</li><li>Use Clear before testing another keyboard or repeating a row. Clear erases the marks and returns focus to the map.</li></ol>
+    </section>
+    <section class="guide-section">
+      <h2>Read the map after a key press</h2>
+      <div class="guide-examples"><details><summary>Press A, then A again</summary><p>The first press marks the A position and shows KeyA next to the count. The second press leaves the same position marked without adding a second key.</p></details><details><summary>Press each Shift key on its own</summary><p>The map has separate positions for ShiftLeft and ShiftRight. Check each side in turn if an app only responds when you use one of them.</p></details><details><summary>Press a key with an extra ISO position</summary><p>The counter can show a delivered code even when the ANSI drawing has no matching position. Check how the key behaves in Keyboard Viewer too.</p></details></div>
+    </section>
+    <section class="guide-section">
+    <h2>Physical position or typed character?</h2>
+    <p>Use the key map for physical positions. Use Keyboard Viewer to check what your selected input source assigns to each position.</p>
+    <div class="guide-table-scroll" tabindex="0" role="region" aria-label="Physical position or typed character?">
+      <table>
+        <thead><tr><th scope="col">What to compare</th><th scope="col">Browser key map</th><th scope="col">Keyboard Viewer in macOS</th></tr></thead>
+        <tbody><tr><th scope="row">What it shows</th><td>Positions on a fixed ANSI map and the latest key code.</td><td>The layout for your current input source.</td></tr><tr><th scope="row">Useful when</th><td>You want to track the positions you have already pressed.</td><td>You want to see the character assigned to a key with a modifier held.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+    <section class="guide-section">
+      <h2>Keys the browser may never see</h2>
+      <p>macOS or the browser can handle shortcuts before the page gets a key event. Fn, the power button, and Touch ID need separate checks. The tool remembers <strong>distinct positions</strong>, so it cannot count accidental double presses of the same key. Try entering the suspect letter once at a time in a text editor to check for repeated characters.</p>
+      <ul class="guide-sources"><li><a href="https://support.apple.com/en-euro/guide/mac-help/mchlp1015/mac">Open the built-in Keyboard Viewer</a></li><li><a href="https://support.apple.com/en-us/102550">Run the built-in Apple Diagnostics</a></li></ul>
+    </section>
+    <section class="guide-section">
+      <h2>Frequently asked questions</h2>
+      <div class="guide-faq"><h3>Can I test an external keyboard?</h3><p>Yes. Disconnect any keyboard you are not testing so you know which device supplied the input.</p></div><div class="guide-faq"><h3>Will the map match ISO or JIS?</h3><p>The drawing uses ANSI. Some keys on ISO and JIS layouts have different positions or no tile.</p></div><div class="guide-faq"><h3>Why did Tab leave the test area?</h3><p>Tab keeps its normal focus navigation. Click the test area again to continue.</p></div><div class="guide-faq"><h3>Does the key map save what I type?</h3><p>It tracks key codes for the active view. Only the result and the note you enter in the result panel are saved.</p></div>
+    </section>
+    <nav class="guide-section" aria-labelledby="related-checks">
+      <h2 id="related-checks">See also</h2>
+      <ul class="guide-related"><li><a href="/macbook-trackpad-test/">MacBook Trackpad Test <span aria-hidden="true">→</span></a></li><li><a href="/macbook-screen-test/">MacBook Screen Test <span aria-hidden="true">→</span></a></li><li><a href="/macbook-port-check/">MacBook Port Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-cpu-and-memory-check/">MacBook CPU and Memory Check <span aria-hidden="true">→</span></a></li></ul>
+    </nav>
+    <section class="guide-action">
+      <div><h2>Repeat the missed presses</h2><p>Use Clear and try the suspect keys once each.</p></div>
+      <a class="button primary" href="#check-tool">Back to the keyboard map</a>
+    </section>
+    <p class="guide-updated">Updated <time datetime="2026-12-02">02.12.2026</time></p>
+  </article></main></div></div>
+  <noscript>Turn on JavaScript in your browser to run the checks.</noscript>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="app-base" content="/">
+  <meta name="app-origin" content="https://machardwarecheck.com">
+  <meta name="theme-color" content="#f6f7f8">
+  <meta name="description" content="Use the MacBook Wi-Fi and Bluetooth check to investigate dropped connections. Compare networks, try a known working accessory, and see what macOS reports.">
+  <title>MacBook Wi-Fi and Bluetooth Check for Connection Drops</title>
+  <link rel="canonical" href="https://machardwarecheck.com/macbook-wi-fi-and-bluetooth-check/">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="app"><div class="workspace"><main id="main"><article class="check-guide" aria-labelledby="guide-title">
+    <header class="guide-header">
+      <h1 id="guide-title">MacBook Wi-Fi and Bluetooth Check</h1>
+      <p class="guide-answer">Use the <strong>MacBook Wi-Fi and Bluetooth check</strong> to try a familiar network and a known working accessory separately, then narrow down when each connection drops.</p>
+    </header>
+    <section class="guide-section">
+      <h2>Give each connection its own test</h2>
+      <ol class="guide-how-to"><li>Open Wi-Fi in System Settings and join a network you know. Load a few sites, then load those same sites from another device in the same spot.</li><li>Open Bluetooth in System Settings. Connect a mouse or headphones that work elsewhere and use the device for a few minutes at your usual distance.</li><li>If Wi-Fi works near the router only, repeat from both locations. If Bluetooth drops, bring the accessory closer and remove the dock or hub temporarily to change one variable.</li></ol>
+    </section>
+    <section class="guide-section">
+      <h2>Follow the dropout</h2>
+      <div class="guide-examples"><details><summary>Both devices join Wi-Fi but neither can load pages</summary><p>A shared network or internet problem is plausible. Try a second connection before concluding the Mac has a Wi-Fi fault.</p></details><details><summary>The Mac works on a second network in the same room</summary><p>The first network is worth investigating. Run Wireless Diagnostics while connected to the network giving you trouble.</p></details><details><summary>Headphones pair, but audio cuts out during playback</summary><p>Pairing only establishes the connection. Keep a short local audio clip playing while you move closer, then try the same headphones with another device.</p></details></div>
+    </section>
+    
+    <section class="guide-section">
+      <h2>What to measure in macOS</h2>
+      <p>The page cannot read <strong>Wi-Fi radio or Bluetooth diagnostics</strong>. Use the built-in Wireless Diagnostics to investigate a connected Wi-Fi network. It can generate a .tar.gz report under /var/tmp without changing network settings. For Bluetooth, use the built-in device list to check pairing and repeat the same task with another accessory.</p>
+      <ul class="guide-sources"><li><a href="https://support.apple.com/en-ie/guide/mac-help/mchlf4de377f/27/mac/27">Analyze Wi-Fi with the built-in Wireless Diagnostics</a></li><li><a href="https://support.apple.com/en-euro/guide/mac-help/blth1004/27/mac/27">Pair and check accessories in Bluetooth settings</a></li></ul>
+    </section>
+    <section class="guide-section">
+      <h2>Frequently asked questions</h2>
+      <div class="guide-faq"><h3>Does Connected mean the internet works?</h3><p>The Mac can join a router while the internet connection is down. Try opening several sites and compare another device.</p></div><div class="guide-faq"><h3>Can this page measure my Wi-Fi speed?</h3><p>It guides a connection check and runs no throughput test. Wireless Diagnostics can help investigate a connection that is already giving you trouble.</p></div><div class="guide-faq"><h3>Does Wireless Diagnostics test Bluetooth too?</h3><p>It analyzes Wi-Fi. Check Bluetooth pairing and sustained use separately.</p></div><div class="guide-faq"><h3>Where do I open Wireless Diagnostics?</h3><p>Hold Option, open the Wi-Fi menu in the menu bar, and choose Open Wireless Diagnostics.</p></div>
+    </section>
+    <nav class="guide-section" aria-labelledby="related-checks">
+      <h2 id="related-checks">See also</h2>
+      <ul class="guide-related"><li><a href="/macbook-port-check/">MacBook Port Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-camera-test/">MacBook Camera Test <span aria-hidden="true">→</span></a></li><li><a href="/macbook-speaker-test/">MacBook Speaker Test <span aria-hidden="true">→</span></a></li><li><a href="/macbook-cpu-and-memory-check/">MacBook CPU and Memory Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-keyboard-test/">MacBook Keyboard Test <span aria-hidden="true">→</span></a></li><li><a href="/macbook-trackpad-test/">MacBook Trackpad Test <span aria-hidden="true">→</span></a></li></ul>
+    </nav>
+    <section class="guide-action">
+      <div><h2>Write down where it drops</h2><p>Record the network or accessory, your distance from it, and whether the dropout followed.</p></div>
+      <a class="button primary" href="#check-result">Record the connection result</a>
+    </section>
+    <p class="guide-updated">Updated <time datetime="2026-12-02">02.12.2026</time></p>
+  </article></main></div></div>
+  <noscript>Turn on JavaScript in your browser to run the checks.</noscript>
+</body>
+</html>

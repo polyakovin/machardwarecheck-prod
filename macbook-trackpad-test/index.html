@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="app-base" content="/">
+  <meta name="app-origin" content="https://machardwarecheck.com">
+  <meta name="theme-color" content="#f6f7f8">
+  <meta name="description" content="Try the MacBook trackpad test to draw a line, check primary and secondary clicks, and see whether two-finger scrolling is reaching the browser as expected.">
+  <title>MacBook Trackpad Test for Dragging, Clicks and Scrolling</title>
+  <link rel="canonical" href="https://machardwarecheck.com/macbook-trackpad-test/">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="app"><div class="workspace"><main id="main"><article class="check-guide" aria-labelledby="guide-title">
+    <header class="guide-header">
+      <h1 id="guide-title">MacBook Trackpad Test</h1>
+      <p class="guide-answer">Try the <strong>MacBook trackpad test</strong> to trace pointer movement and see whether the browser receives clicks, secondary clicks, and scrolling.</p>
+    </header>
+    <section class="guide-section">
+      <h2>Use the drawing area</h2>
+      <ol class="guide-how-to"><li>Press and hold on the trackpad as you drag the pointer across the canvas. Make a long diagonal, then a slow curve through the area that feels unreliable.</li><li>Click and release over the canvas. Try the secondary click gesture you use in macOS and slide two fingers up or down. Check Clicks, Secondary clicks, and Scrolls after each action.</li><li>Choose Clear to remove the drawing and leave your counters in place. Reload the page if you need to start the counts from zero.</li></ol>
+    </section>
+    <section class="guide-section">
+      <h2>Follow the trace and counters</h2>
+      <div class="guide-examples"><details><summary>Drag slowly across both diagonals</summary><p>A continuous stroke means the page kept receiving movement during those drags. Repeat a gap using the same physical area of the trackpad to see whether it is reproducible.</p></details><details><summary>Use a two-finger secondary click</summary><p>Secondary clicks rises when macOS sends a context-menu event. The test suppresses the menu so it cannot cover the canvas. If the number stays put, check the gesture setting first.</p></details><details><summary>Scroll once and watch several increments</summary><p>One movement can send several wheel events. The total means scrolling reached the browser and counts events, independent of the number of swipes.</p></details></div>
+    </section>
+    
+    <section class="guide-section">
+      <h2>What you need to try in macOS</h2>
+      <p>The canvas sees <strong>pointer and wheel events</strong>. A mouse can produce the same events, so set it aside when testing the built-in trackpad. Force click, haptic feedback, pinch, and system gestures need a separate check. Use the built-in Trackpad settings to see which gestures are enabled and where to try them.</p>
+      <ul class="guide-sources"><li><a href="https://support.apple.com/en-us/102482">Check gestures in the built-in Trackpad settings</a></li><li><a href="https://support.apple.com/en-us/102550">Run the built-in Apple Diagnostics</a></li></ul>
+    </section>
+    <section class="guide-section">
+      <h2>Frequently asked questions</h2>
+      <div class="guide-faq"><h3>Can I test tap to click?</h3><p>Enable Tap to click in Trackpad settings, then tap over the canvas and watch Clicks.</p></div><div class="guide-faq"><h3>Why does the page stop scrolling over the canvas?</h3><p>The canvas consumes wheel events for the Scrolls counter. Move the pointer outside the canvas to scroll the page.</p></div><div class="guide-faq"><h3>Will this test tell me how hard I pressed?</h3><p>It draws the pointer path while you hold a primary press. It provides no force reading.</p></div><div class="guide-faq"><h3>Can I test a Magic Trackpad here?</h3><p>Yes. Move or click with only the connected trackpad you want to check.</p></div>
+    </section>
+    <nav class="guide-section" aria-labelledby="related-checks">
+      <h2 id="related-checks">See also</h2>
+      <ul class="guide-related"><li><a href="/macbook-keyboard-test/">MacBook Keyboard Test <span aria-hidden="true">→</span></a></li><li><a href="/macbook-screen-test/">MacBook Screen Test <span aria-hidden="true">→</span></a></li><li><a href="/macbook-wi-fi-and-bluetooth-check/">MacBook Wi-Fi and Bluetooth Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-cpu-and-memory-check/">MacBook CPU and Memory Check <span aria-hidden="true">→</span></a></li></ul>
+    </nav>
+    <section class="guide-action">
+      <div><h2>Trace the same path twice</h2><p>Try a slow diagonal through the part of the trackpad that gave you trouble.</p></div>
+      <a class="button primary" href="#check-tool">Back to the drawing area</a>
+    </section>
+    <p class="guide-updated">Updated <time datetime="2026-12-02">02.12.2026</time></p>
+  </article></main></div></div>
+  <noscript>Turn on JavaScript in your browser to run the checks.</noscript>
+</body>
+</html>

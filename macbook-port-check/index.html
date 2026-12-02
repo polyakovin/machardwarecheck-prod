@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="app-base" content="/">
+  <meta name="app-origin" content="https://machardwarecheck.com">
+  <meta name="theme-color" content="#f6f7f8">
+  <meta name="description" content="Use the MacBook port check to test data, charging, and display connections separately. Match each port and cable to the device you want to use with it.">
+  <title>MacBook Port Check for USB-C, HDMI and Other Connectors</title>
+  <link rel="canonical" href="https://machardwarecheck.com/macbook-port-check/">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="app"><div class="workspace"><main id="main"><article class="check-guide" aria-labelledby="guide-title">
+    <header class="guide-header">
+      <h1 id="guide-title">MacBook Port Check</h1>
+      <p class="guide-answer">Use this <strong>MacBook port check</strong> to try a known working device in each compatible connector and verify data, charging, and display output separately.</p>
+    </header>
+    <section class="guide-section">
+      <h2>Test one connection at a time</h2>
+      <ol class="guide-how-to"><li>Match the accessory to the ports your MacBook model supports. Start with an undamaged cable and device that work together on another compatible port.</li><li>Plug in the device directly and try the function you need. For a drive, open a file in Finder. For HDMI, select the matching input on the display and confirm it shows the Mac desktop.</li><li>In System Information, look under USB or Thunderbolt for the device when relevant. Move the same setup to another compatible port before swapping the cable.</li></ol>
+    </section>
+    <section class="guide-section">
+      <h2>Trace where the connection fails</h2>
+      <div class="guide-examples"><details><summary>A phone charges, but the Mac never sees it</summary><p>Charging confirms that some power is getting through. Unlock the phone, then try a cable you know carries data and check whether the device appears under USB.</p></details><details><summary>A monitor works directly but goes dark through a dock</summary><p>The dock, its upstream cable, or its configuration may be part of the problem. Keep the same monitor and test the direct connection first.</p></details><details><summary>The same drive and cable work in one connector only</summary><p>Check that both connectors support the same protocol before writing down which one failed. USB-C describes the shape, and two matching ports can support different functions.</p></details></div>
+    </section>
+    <section class="guide-section">
+    <h2>When to add the hub back</h2>
+    <p>Establish that a direct connection works before testing the setup you normally use through a hub.</p>
+    <div class="guide-table-scroll" tabindex="0" role="region" aria-label="When to add the hub back">
+      <table>
+        <thead><tr><th scope="col">What to compare</th><th scope="col">Direct connection</th><th scope="col">Through a hub or dock</th></tr></thead>
+        <tbody><tr><th scope="row">Path under test</th><td>Mac port, cable, and accessory.</td><td>Also includes the hub and its connection to the Mac.</td></tr><tr><th scope="row">When to use it</th><td>Checking one port with as few variables as possible.</td><td>Confirming the actual desk setup after the direct test.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+    <section class="guide-section">
+      <h2>What software can confirm</h2>
+      <p>A browser cannot inspect <strong>every physical connector</strong> or certify link speed, power delivery, or cable quality. The built-in System Information app can show whether macOS detects compatible hardware. A listed device still needs a functional test if you care about charging, video, or file access.</p>
+      <ul class="guide-sources"><li><a href="https://support.apple.com/en-ie/guide/mac-help/mchlf779ae93/27/mac/27">Find detected devices in the built-in System Information app</a></li><li><a href="https://support.apple.com/en-us/109523">Identify the ports your Mac model supports</a></li></ul>
+    </section>
+    <section class="guide-section">
+      <h2>Frequently asked questions</h2>
+      <div class="guide-faq"><h3>Can all USB-C ports drive a display?</h3><p>Check your Mac model’s specifications and make sure the cable and adapter support video. A matching plug shape is only one requirement.</p></div><div class="guide-faq"><h3>Can charging work when data fails?</h3><p>Yes. Use a known data cable and try opening a file on a compatible device.</p></div><div class="guide-faq"><h3>Can I use the same method for an SD card slot?</h3><p>Yes. Try a working card and confirm Finder can open a file from it.</p></div><div class="guide-faq"><h3>What if HDMI shows No Signal?</h3><p>Confirm the display input, then try the same cable with another compatible device or try a cable you already know works.</p></div>
+    </section>
+    <nav class="guide-section" aria-labelledby="related-checks">
+      <h2 id="related-checks">See also</h2>
+      <ul class="guide-related"><li><a href="/macbook-ssd-and-storage-check/">MacBook SSD and Storage Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-screen-test/">MacBook Screen Test <span aria-hidden="true">→</span></a></li><li><a href="/macbook-battery-health-check/">MacBook Battery Health Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-wi-fi-and-bluetooth-check/">MacBook Wi-Fi and Bluetooth Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-microphone-test/">MacBook Microphone Test <span aria-hidden="true">→</span></a></li></ul>
+    </nav>
+    <section class="guide-action">
+      <div><h2>Mark the exact connection</h2><p>Note the port location, cable, device, and function you tried.</p></div>
+      <a class="button primary" href="#check-result">Record the port result</a>
+    </section>
+    <p class="guide-updated">Updated <time datetime="2026-12-02">02.12.2026</time></p>
+  </article></main></div></div>
+  <noscript>Turn on JavaScript in your browser to run the checks.</noscript>
+</body>
+</html>

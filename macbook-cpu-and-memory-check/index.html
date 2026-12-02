@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="app-base" content="/">
+  <meta name="app-origin" content="https://machardwarecheck.com">
+  <meta name="theme-color" content="#f6f7f8">
+  <meta name="description" content="Follow the MacBook CPU and memory check to read Activity Monitor during a Mac slowdown. See which processes use the CPU and how memory pressure changes.">
+  <title>MacBook CPU and Memory Check with Activity Monitor</title>
+  <link rel="canonical" href="https://machardwarecheck.com/macbook-cpu-and-memory-check/">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="app"><div class="workspace"><main id="main"><article class="check-guide" aria-labelledby="guide-title">
+    <header class="guide-header">
+      <h1 id="guide-title">MacBook CPU and Memory Check</h1>
+      <p class="guide-answer">Use this <strong>MacBook CPU and memory check</strong> to observe processor activity and memory pressure in Activity Monitor while repeating the task that feels slow.</p>
+    </header>
+    <section class="guide-section">
+      <h2>Catch the slowdown while it happens</h2>
+      <ol class="guide-how-to"><li>Find Activity Monitor in Spotlight. In the CPU tab, sort by % CPU and watch which process rises when you start the task that usually slows down.</li><li>In the Memory tab, watch Memory Pressure and Swap Used over the same task. Check again after the task finishes so you can compare the two states.</li><li>If failures continue, save your work and run Apple Diagnostics using the startup instructions for your Mac. Keep any reference code with the result.</li></ol>
+    </section>
+    <section class="guide-section">
+      <h2>Read a busy system without guessing</h2>
+      <div class="guide-examples"><details><summary>The CPU spikes during an export and settles when it ends</summary><p>The timing fits the workload. A short spike with a matching task is a different observation from one process staying busy while you are idle.</p></details><details><summary>There is some swap, but Memory Pressure stays green</summary><p>Swap Used reports startup-disk space used for swap. The pressure graph gives more context about how memory is coping now.</p></details><details><summary>Memory Pressure rises as you reopen a large project</summary><p>Close apps you are not using, then repeat the same project. Record whether the graph and the slowdown both change.</p></details></div>
+    </section>
+    <section class="guide-section">
+    <h2>A live workload check or hardware diagnostics?</h2>
+    <p>Start with Activity Monitor to catch a recurring slowdown. Use Apple Diagnostics when you need to investigate a possible hardware fault.</p>
+    <div class="guide-table-scroll" tabindex="0" role="region" aria-label="A live workload check or hardware diagnostics?">
+      <table>
+        <thead><tr><th scope="col">What to compare</th><th scope="col">Activity Monitor</th><th scope="col">Apple Diagnostics</th></tr></thead>
+        <tbody><tr><th scope="row">When it runs</th><td>During a normal macOS session alongside your work.</td><td>From startup, outside your ordinary workload.</td></tr><tr><th scope="row">What to keep</th><td>The process name and what the graphs did during the task.</td><td>The reference code, if the test reports one.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+    <section class="guide-section">
+      <h2>What your readings mean</h2>
+      <p>This site cannot read <strong>per-process CPU use or real memory pressure</strong>. The guide runs no benchmark and assigns no performance score. Use the built-in Activity Monitor for live readings and Apple Diagnostics for a hardware check when a problem persists.</p>
+      <ul class="guide-sources"><li><a href="https://support.apple.com/guide/activity-monitor/view-cpu-activity-actmntr43452/mac">Monitor CPU activity in Activity Monitor</a></li><li><a href="https://support.apple.com/en-au/guide/activity-monitor/-actmntr1004/mac">Read memory usage and swap in Activity Monitor</a></li><li><a href="https://support.apple.com/en-us/102550">Run the built-in Apple Diagnostics</a></li></ul>
+    </section>
+    <section class="guide-section">
+      <h2>Frequently asked questions</h2>
+      <div class="guide-faq"><h3>Does high CPU use mean the processor is faulty?</h3><p>A busy app can push CPU usage up normally. Look at which process stays busy and what the Mac was doing then.</p></div><div class="guide-faq"><h3>What is Memory Pressure?</h3><p>It shows how efficiently memory is serving current work. macOS considers more than free RAM when it draws this graph.</p></div><div class="guide-faq"><h3>What does Swap Used measure?</h3><p>It measures disk space being used to move data to and from RAM.</p></div><div class="guide-faq"><h3>Does this page stress-test RAM?</h3><p>The page provides a walkthrough for Activity Monitor. Follow Apple’s startup instructions to run its separate hardware diagnostic.</p></div>
+    </section>
+    <nav class="guide-section" aria-labelledby="related-checks">
+      <h2 id="related-checks">See also</h2>
+      <ul class="guide-related"><li><a href="/macbook-cooling-check/">MacBook Cooling Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-ssd-and-storage-check/">MacBook SSD and Storage Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-battery-health-check/">MacBook Battery Health Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-wi-fi-and-bluetooth-check/">MacBook Wi-Fi and Bluetooth Check <span aria-hidden="true">→</span></a></li></ul>
+    </nav>
+    <section class="guide-action">
+      <div><h2>Keep the task and reading together</h2><p>Record what you were doing and the process, pressure change, or code you saw.</p></div>
+      <a class="button primary" href="#check-result">Record the performance result</a>
+    </section>
+    <p class="guide-updated">Updated <time datetime="2026-12-02">02.12.2026</time></p>
+  </article></main></div></div>
+  <noscript>Turn on JavaScript in your browser to run the checks.</noscript>
+</body>
+</html>

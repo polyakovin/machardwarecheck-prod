@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="app-base" content="/">
+  <meta name="app-origin" content="https://machardwarecheck.com">
+  <meta name="theme-color" content="#f6f7f8">
+  <meta name="description" content="Follow the MacBook SSD and storage check to find free space, identify the physical drive, and understand what Disk Utility and First Aid can tell you.">
+  <title>MacBook SSD and Storage Check with Disk Utility Tools</title>
+  <link rel="canonical" href="https://machardwarecheck.com/macbook-ssd-and-storage-check/">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="app"><div class="workspace"><main id="main"><article class="check-guide" aria-labelledby="guide-title">
+    <header class="guide-header">
+      <h1 id="guide-title">MacBook SSD and Storage Check</h1>
+      <p class="guide-answer">Use this <strong>MacBook SSD and storage check</strong> to find available space, view drive information, and decide whether to run First Aid in Disk Utility.</p>
+    </header>
+    <section class="guide-section">
+      <h2>Look up the space and drive separately</h2>
+      <ol class="guide-how-to"><li>In System Settings, open General → Storage. Note the available space and the categories using it.</li><li>Open Disk Utility, choose View → Show All Devices, and select the physical drive at the top of its group. Look at the information Disk Utility makes available for that device.</li><li>Back up important files before running First Aid. Check each volume first, then the containers and finally the device. Apple may direct you to macOS Recovery for the startup disk.</li></ol>
+    </section>
+    <section class="guide-section">
+      <h2>Interpret the readings you find</h2>
+      <div class="guide-examples"><details><summary>Storage shows little room for a download</summary><p>This is a capacity finding. Check the categories using space before you remove anything, especially when the drive contains the only copy of a file.</p></details><details><summary>The sidebar only lists volumes</summary><p>Choose Show All Devices. The new hierarchy lets you distinguish the physical drive from the volumes inside it.</p></details><details><summary>First Aid finishes successfully</summary><p>Disk Utility reported success for that check. Record which item you checked, because a result for one volume is narrower than a check of the whole device.</p></details></div>
+    </section>
+    <section class="guide-section">
+    <h2>Drive information and disk repair</h2>
+    <p>Check device information for the drive’s reported status. Run First Aid when you need to check or repair directory and formatting errors.</p>
+    <div class="guide-table-scroll" tabindex="0" role="region" aria-label="Drive information and disk repair">
+      <table>
+        <thead><tr><th scope="col">What to compare</th><th scope="col">Device information</th><th scope="col">First Aid</th></tr></thead>
+        <tbody><tr><th scope="row">What it reports</th><td>Drive details and S.M.A.R.T. status where available.</td><td>Whether the selected item passes the disk check or has errors.</td></tr><tr><th scope="row">What it changes</th><td>Viewing the information leaves the drive alone.</td><td>Attempts repairs when possible. Back up first.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+    <section class="guide-section">
+      <h2>What the browser cannot read</h2>
+      <p>This guide cannot read <strong>S.M.A.R.T. data</strong>, estimate SSD wear, or run repairs. A healthy-looking status tells you what the drive reports now. A free command-line utility can show more detail when macOS and the drive expose it. For a reported failure or a First Aid error, follow the Disk Utility guide and make sure your files are backed up.</p>
+      <ul class="guide-sources"><li><a href="https://support.apple.com/en-asia/guide/mac-help/mchlp2548/27/mac/27">Read drive status with the built-in Disk Utility</a></li><li><a href="https://support.apple.com/en-us/102611">Run First Aid using Apple’s repair guide</a></li><li><a href="https://github.com/smartmontools/smartmontools">Read available S.M.A.R.T. attributes with a free command-line utility</a></li></ul>
+    </section>
+    <section class="guide-section">
+      <h2>Frequently asked questions</h2>
+      <div class="guide-faq"><h3>Where do I see free space on a MacBook?</h3><p>Open System Settings → General → Storage. Use the storage categories to see what is taking up room.</p></div><div class="guide-faq"><h3>Does this page show the SSD health percentage?</h3><p>It has no access to SSD wear counters. Check the drive details available in Disk Utility.</p></div><div class="guide-faq"><h3>Is a volume the same as the physical drive?</h3><p>A volume is one part of the storage layout. Show All Devices displays the hierarchy above it.</p></div><div class="guide-faq"><h3>Will First Aid recover deleted files?</h3><p>First Aid checks and repairs certain disk errors. Use a backup to restore a file you deleted.</p></div>
+    </section>
+    <nav class="guide-section" aria-labelledby="related-checks">
+      <h2 id="related-checks">See also</h2>
+      <ul class="guide-related"><li><a href="/macbook-cpu-and-memory-check/">MacBook CPU and Memory Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-port-check/">MacBook Port Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-battery-health-check/">MacBook Battery Health Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-cooling-check/">MacBook Cooling Check <span aria-hidden="true">→</span></a></li></ul>
+    </nav>
+    <section class="guide-action">
+      <div><h2>Keep the drive result with your checkup</h2><p>Note the available space and any message Disk Utility reported.</p></div>
+      <a class="button primary" href="#check-result">Record the storage result</a>
+    </section>
+    <p class="guide-updated">Updated <time datetime="2026-12-02">02.12.2026</time></p>
+  </article></main></div></div>
+  <noscript>Turn on JavaScript in your browser to run the checks.</noscript>
+</body>
+</html>

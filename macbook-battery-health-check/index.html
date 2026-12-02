@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="app-base" content="/">
+  <meta name="app-origin" content="https://machardwarecheck.com">
+  <meta name="theme-color" content="#f6f7f8">
+  <meta name="description" content="Use the MacBook battery health check to find the battery condition, maximum capacity, and cycle count in macOS, then look up the limit for your model.">
+  <title>MacBook Battery Health, Capacity and Cycle Count Check</title>
+  <link rel="canonical" href="https://machardwarecheck.com/macbook-battery-health-check/">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="app"><div class="workspace"><main id="main"><article class="check-guide" aria-labelledby="guide-title">
+    <header class="guide-header">
+      <h1 id="guide-title">MacBook Battery Health Check</h1>
+      <p class="guide-answer">Follow this <strong>MacBook battery health check</strong> to find the condition, maximum capacity, and cycle count macOS reports for your battery.</p>
+    </header>
+    <section class="guide-section">
+      <h2>Find the three battery readings</h2>
+      <ol class="guide-how-to"><li>In System Settings, open Battery and look for Battery Health. Open its details if your macOS version shows an information button. Write down the condition and Maximum Capacity if available.</li><li>Hold Option and open the Apple menu. Choose System Information, then select Power and read Cycle Count.</li><li>Look up the limit for your exact model in Apple’s cycle count table. To check charging separately, connect a compatible adapter and check whether macOS detects it.</li></ol>
+    </section>
+    <section class="guide-section">
+      <h2>Read the battery status in context</h2>
+      <div class="guide-examples"><details><summary>Maximum Capacity says 86% while the menu shows 100%</summary><p>Maximum Capacity compares what the battery can hold with what it held when new. The menu percentage describes the current charge relative to the battery’s available capacity.</p></details><details><summary>You use half the battery twice, with a recharge in between</summary><p>That can add up to one full cycle. A cycle counts total battery energy used and does not require a single session or a full discharge.</p></details><details><summary>The adapter is plugged in but charging pauses</summary><p>Check what macOS says about the power source and whether Optimized Battery Charging or a charge limit is active before treating the pause as a fault.</p></details></div>
+    </section>
+    <section class="guide-section">
+    <h2>Capacity and cycle count answer different questions</h2>
+    <p>Read both figures alongside the battery condition. One describes capacity, the other tracks use.</p>
+    <div class="guide-table-scroll" tabindex="0" role="region" aria-label="Capacity and cycle count answer different questions">
+      <table>
+        <thead><tr><th scope="col">What to compare</th><th scope="col">Maximum Capacity</th><th scope="col">Cycle Count</th></tr></thead>
+        <tbody><tr><th scope="row">What it measures</th><td>Capacity relative to when the battery was new.</td><td>Full charge cycles accumulated from battery use.</td></tr><tr><th scope="row">Where to look</th><td>Battery Health in System Settings.</td><td>Power in System Information.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+    <section class="guide-section">
+      <h2>What these readings can predict</h2>
+      <p>The browser cannot read the battery’s <strong>service condition or cycle count</strong>. Even the figures in macOS cannot tell you how many hours it will last on a particular day. Workload and display brightness change power use. Use the built-in Battery settings and System Information for the model’s actual readings.</p>
+      <ul class="guide-sources"><li><a href="https://support.apple.com/en-sg/guide/mac-help/mchlfc3b7879/mac">Check Battery Health in macOS</a></li><li><a href="https://support.apple.com/en-us/102888">Find Cycle Count and the model limit</a></li></ul>
+    </section>
+    <section class="guide-section">
+      <h2>Frequently asked questions</h2>
+      <div class="guide-faq"><h3>Does every MacBook have the same cycle limit?</h3><p>No. Check the table using the exact model listed in About This Mac.</p></div><div class="guide-faq"><h3>Is Maximum Capacity the current charge?</h3><p>Maximum Capacity compares stored energy with the battery when new. The current charge rises and falls as you use and charge the Mac.</p></div><div class="guide-faq"><h3>Do I need to drain the battery to count a cycle?</h3><p>Partial discharges add up over time. No deliberate full discharge is needed.</p></div><div class="guide-faq"><h3>What if macOS says Service Recommended?</h3><p>Record the condition as shown and follow the service guidance from Apple. A low cycle count alone cannot clear the message.</p></div>
+    </section>
+    <nav class="guide-section" aria-labelledby="related-checks">
+      <h2 id="related-checks">See also</h2>
+      <ul class="guide-related"><li><a href="/macbook-cooling-check/">MacBook Cooling Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-port-check/">MacBook Port Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-cpu-and-memory-check/">MacBook CPU and Memory Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-ssd-and-storage-check/">MacBook SSD and Storage Check <span aria-hidden="true">→</span></a></li></ul>
+    </nav>
+    <section class="guide-action">
+      <div><h2>Save the readings you found</h2><p>Add the condition, maximum capacity, and cycle count to your note.</p></div>
+      <a class="button primary" href="#check-result">Record the battery result</a>
+    </section>
+    <p class="guide-updated">Updated <time datetime="2026-12-02">02.12.2026</time></p>
+  </article></main></div></div>
+  <noscript>Turn on JavaScript in your browser to run the checks.</noscript>
+</body>
+</html>

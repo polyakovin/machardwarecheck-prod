@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="app-base" content="/">
+  <meta name="app-origin" content="https://machardwarecheck.com">
+  <meta name="theme-color" content="#f6f7f8">
+  <meta name="description" content="Use the MacBook cooling check to observe heat, fan noise, or shutdowns during normal use. See when to check CPU activity and when to run built-in diagnostics.">
+  <title>MacBook Cooling Check for Heat, Fan Noise and Shutdowns</title>
+  <link rel="canonical" href="https://machardwarecheck.com/macbook-cooling-check/">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="app"><div class="workspace"><main id="main"><article class="check-guide" aria-labelledby="guide-title">
+    <header class="guide-header">
+      <h1 id="guide-title">MacBook Cooling Check</h1>
+      <p class="guide-answer">Use this <strong>MacBook cooling check</strong> to note when heat, fan noise, or shutdowns occur, then see whether the symptoms coincide with a busy process.</p>
+    </header>
+    <section class="guide-section">
+      <h2>Observe your usual workload</h2>
+      <ol class="guide-how-to"><li>Put the MacBook on a hard, flat surface with the vents clear if the model has them. Let it sit while you check what it sounds like at rest.</li><li>Repeat a task you normally run. Observe when the case warms or the fans become audible. If either persists after the task ends, open the CPU tab in Activity Monitor.</li><li>If shutdowns recur during ordinary use or you hear a grinding sound, save your work and follow Apple’s instructions for starting diagnostics. Record the conditions and any reference code.</li></ol>
+    </section>
+    <section class="guide-section">
+      <h2>Match the symptom to the timing</h2>
+      <div class="guide-examples"><details><summary>The fans become louder during a long export, then settle</summary><p>On a model with fans, that timing is consistent with cooling under load. Write down whether the noise also happens when the Mac is idle.</p></details><details><summary>The case feels warm, and an app stays high in the CPU list</summary><p>Note the process and whether both CPU activity and warmth settle when its work finishes. The timing helps you reproduce the symptom.</p></details><details><summary>A fanless MacBook is silent while the case warms</summary><p>Silence is expected on a model without a fan. Check your model before using fan sound as an observation.</p></details></div>
+    </section>
+    
+    <section class="guide-section">
+      <h2>What this check cannot measure</h2>
+      <p>The browser cannot read <strong>temperature sensors or fan RPM</strong>. A free menu bar monitor can show readings from supported internal sensors. The case and internal components are at different temperatures. Use Activity Monitor to look for background CPU load and Apple Diagnostics for a possible hardware fault.</p>
+      <ul class="guide-sources"><li><a href="https://support.apple.com/en-us/102336">Apple’s guidance on heat and ventilation</a></li><li><a href="https://github.com/exelban/stats">View supported sensors with a free menu bar monitor</a></li><li><a href="https://support.apple.com/guide/activity-monitor/view-cpu-activity-actmntr43452/mac">Monitor CPU activity in Activity Monitor</a></li><li><a href="https://support.apple.com/en-us/102550">Run the built-in Apple Diagnostics</a></li></ul>
+    </section>
+    <section class="guide-section">
+      <h2>Frequently asked questions</h2>
+      <div class="guide-faq"><h3>Does every MacBook have a fan?</h3><p>Some models are fanless. Check the specifications for your exact model before testing for fan noise.</p></div><div class="guide-faq"><h3>Is it normal for the case to get warm?</h3><p>It can warm during normal use, especially when the processor is busy. Note the task and whether it cools after the task ends.</p></div><div class="guide-faq"><h3>What is the safe room temperature for the test?</h3><p>Apple lists an ambient operating range of 10–35 °C (50–95 °F) for Mac laptops. The range refers to the air around the laptop.</p></div><div class="guide-faq"><h3>How should I document an unexpected shutdown?</h3><p>Note the task, surface, and power source. If you run Apple Diagnostics, add any reference code it gives you.</p></div>
+    </section>
+    <nav class="guide-section" aria-labelledby="related-checks">
+      <h2 id="related-checks">See also</h2>
+      <ul class="guide-related"><li><a href="/macbook-cpu-and-memory-check/">MacBook CPU and Memory Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-battery-health-check/">MacBook Battery Health Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-ssd-and-storage-check/">MacBook SSD and Storage Check <span aria-hidden="true">→</span></a></li><li><a href="/macbook-speaker-test/">MacBook Speaker Test <span aria-hidden="true">→</span></a></li></ul>
+    </nav>
+    <section class="guide-action">
+      <div><h2>Record what happened under load</h2><p>Include the task, surface, and whether the noise or warmth subsided.</p></div>
+      <a class="button primary" href="#check-result">Record the cooling result</a>
+    </section>
+    <p class="guide-updated">Updated <time datetime="2026-12-02">02.12.2026</time></p>
+  </article></main></div></div>
+  <noscript>Turn on JavaScript in your browser to run the checks.</noscript>
+</body>
+</html>
